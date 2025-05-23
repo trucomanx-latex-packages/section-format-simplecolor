@@ -1,6 +1,6 @@
 # section-format-simplecolor package
 
-Modifiy de chapter format
+Modifiy de section format
 
 ![Screenshot](screenshot.png)
 
