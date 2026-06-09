@@ -16,6 +16,7 @@
 
 \DeclareStringOption[black]{TitleColor}
 \DeclareStringOption[30pt]{AfterPretitleSpace}
+\DeclareStringOption[2pt]{AfterTitleSpace}
 
 % Procesa las opciones del paquete
 \ProcessKeyvalOptions*
@@ -42,7 +43,7 @@
 \hspace{\SectionFormatSimpleColor@AfterPretitleSpace}%
 #1}%
 }%before code
-[]%after code
+[\vspace{\SectionFormatSimpleColor@AfterTitleSpace}]%after code
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -58,7 +59,7 @@
 \color{\SectionFormatSimpleColor@TitleColor}%
 #1}%
 }%before code
-[]%after code
+[\vspace{\SectionFormatSimpleColor@AfterTitleSpace}]%after code
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
